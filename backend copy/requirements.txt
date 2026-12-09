@@ -1,0 +1,10 @@
+# Python 3.12 recommended. Install in a dedicated virtual environment.
+streamlit>=1.40.0
+python-dotenv>=1.0.1
+google-genai>=1.0.0
+pymupdf>=1.24.0
+Pillow>=10.0.0
+numpy>=1.26.0
+chromadb>=0.5.5
+sentence-transformers>=3.0.0
+torch>=2.2.0
